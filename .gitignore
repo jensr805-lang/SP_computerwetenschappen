@@ -1,0 +1,45 @@
+# Build results
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Visual Studio
+.vs/
+.vscode/
+*.sln.docstates
+*.user
+*.userosscache
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+.vs/
+
+# NuGet
+packages/
+*.nupkg
+*.nuspec
+
+# Local environment
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Rider
+.idea/
+*.sln.iml
+
+# Build and Release folders
+out/
+dist/
