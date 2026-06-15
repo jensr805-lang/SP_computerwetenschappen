@@ -17,10 +17,9 @@ public class Recept
 
     public void ToonInfo()
     {
-        Console.WriteLine($"Recept: {Naam}");
-        Console.WriteLine($"Moeilijkheidsgraad: {Moeilijkheidsgraad}");
-        Console.WriteLine($"Bereidingstijd: {Bereidingstijd} minuten");
-        Console.WriteLine("Ingrediënten:");
+        Console.WriteLine($"Dit recept heet {Naam}.");
+        Console.WriteLine($"De moeilijkheidsgraad van dit recept is {Moeilijkheidsgraad}.");
+        Console.WriteLine("De ingrediënten voor dit recept zijn:");
         foreach (var ingrediënt in Ingredienten)
         {
             Console.WriteLine($"- {ingrediënt}");
