@@ -2,6 +2,7 @@
 var mijnRecept = new Recept(
     naam: "Pannenkoeken",
     moeilijkheidsgraad: "Makkelijk",
+    bereidingstijd: 20,
     ingredienten: new List<string>
     {
         "Bloem",
